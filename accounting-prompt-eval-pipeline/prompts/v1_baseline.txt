@@ -1,0 +1,4 @@
+Extract the vendor name, invoice number, invoice date, subtotal, tax, total amount, and accounting category from the invoice text below. Return the result in JSON format.
+
+Invoice:
+{invoice_text}
